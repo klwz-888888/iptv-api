@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2026-12-02 17:20:52,http://migu.xiao.de5.net:1234/608807420
+2026-12-03 01:49:53,http://migu.xiao.de5.net:1234/608807420
 
 📺央视频道,#genre#
 CCTV-1,http://migu.xiao.de5.net:1234/608807420
@@ -103,9 +103,11 @@ CETV-4,http://migu.xiao.de5.net:1234/923287339
 北京卫视,http://migu.xiao.de5.net:1234/630287636
 湖北卫视,http://migu.xiao.de5.net:1234/947472496
 黑龙江卫视,http://migu.xiao.de5.net:1234/738906901
+黑龙江卫视,https://idclive.hljtv.com:4430/live/hljws_own.m3u8
 重庆卫视,http://migu.xiao.de5.net:1234/738910914
 东方卫视,http://migu.xiao.de5.net:1234/651632648
 东南卫视,http://migu.xiao.de5.net:1234/849116810
+东南卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 甘肃卫视,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 甘肃卫视,https://t.freetv.fun/live/gan-su-wei-shi.php
 甘肃卫视,https://t.freetv.fun/live/gan-su-wei-shi-3.m3u8
@@ -126,7 +128,4 @@ CETV-4,http://migu.xiao.de5.net:1234/923287339
 陕西卫视,http://migu.xiao.de5.net:1234/738910838
 三沙卫视,http://migu.xiao.de5.net:1234/961023778
 
-广东频道,#genre#
-广东珠江,http://migu.xiao.de5.net:1234/639731952
-广东卫视,http://migu.xiao.de5.net:1234/608831231
-大湾区卫视,http://migu.xiao.de5.net:1234/608917627
+☘️辽宁地方台,#genre#
